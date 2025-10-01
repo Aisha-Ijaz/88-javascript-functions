@@ -1,0 +1,30 @@
+#navbar {
+  display: none;
+  background: lightblue;
+  padding: 10px;
+}
+#navbar.show {
+  display: block;
+}
+
+.highlight {
+  background-color: yellow;
+}
+
+#topBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 20px;
+  background-color: lightblue;
+  border: none;
+  cursor: pointer;
+}
+
+#profilePic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #333;
+}

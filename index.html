@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>88 function Assignments</title>
+  </head>
+  <body>
+    <nav>
+      <button onclick="toggleNavbar()">Toggle Navbar</button>
+      <div id="navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </div>
+    </nav>
+    <br />
+    <form id="myForm">
+      Email:
+      <input type="email" id="email" name="email" /><br /><br />
+      Password:
+      <input type="password" id="password" name="password" /><br /><br />
+      <button type="button" onclick="submitForm()">Submit</button>
+    </form>
+    <div>
+      <h2>Shopping Cart: <span id="cartCount">0</span> items</h2>
+
+      <button onclick="addToCart('Apple')">Add Apple</button>
+      <button onclick="addToCart('Banana')">Add Banana</button>
+    </div>
+    <br />
+    <p id="text">
+      JavaScript is a powerful programming language. Learning JavaScript can be
+      fun.
+    </p>
+
+    <button id="topBtn" onclick="scrollToTop()">Scroll To Top</button>
+
+    <div>
+      <h2>Update Profile Picture</h2>
+      <img
+        id="profilePic"
+        src="./assets/profile Image.jpg"
+        alt="Profile Picture"
+      /><br /><br />
+      <input type="file" id="fileInput" accept="image/*" />
+      <button onclick="updateProfilePicture()">Upload</button>
+    </div>
+    <div>
+  <form id="registerForm" onsubmit="return comparePasswords();">
+    Password: <input type="password" id="password"><br>
+    Confirm Password: <input type="password" id="confirmPassword"><br>
+    <button type="submit">Register</button>
+  </form>
+</div>
+<p id="myPara">Hello Aisha!</p>
+<div id="myBox">
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+
+Why do we use it?
+It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. </p>
+
+</div>
+
+     </body>
+  <script src="./script.js"></script>
+</html>
